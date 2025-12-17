@@ -1,0 +1,23 @@
+@for(server of servers; track server.id) {
+<div class="server-container">
+  <div>
+    <div>
+      <label>Name: </label>
+      <span>{{ server.name }}</span>
+    </div>
+    <div>
+      <label>Image: </label>
+      <span>{{ server.image }}</span>
+    </div>
+    <div>
+      <label>Status: </label>
+      <span>{{ server.status }}</span>
+    </div>
+  </div>
+  <div class="server-btn-container" style="display: flex; align-items: center">
+    <button>start</button>
+    <button>stop</button>
+    <button>delete</button>
+  </div>
+</div>
+}
